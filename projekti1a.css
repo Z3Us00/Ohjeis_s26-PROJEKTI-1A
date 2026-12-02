@@ -35,7 +35,6 @@ label   {
     background-color: yellow;
 }
 
-
 #dropbox:focus-visible    {
     background-color: yellow;
 }
@@ -47,9 +46,6 @@ label   {
 #palaute:focus-visible {
     background-color: yellow;
 }
-
 #tyhjenna {
-    margin-bottom: 1rem;
+    margin: 1rem 0;
 }
-
-#lähetä
